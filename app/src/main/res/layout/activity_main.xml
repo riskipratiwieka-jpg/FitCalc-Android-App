@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="30dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hello, Eka Riski Pratiwi!"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/gray"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FitCalc 🥗"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_primary"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mulai hidup sehat dengan mengetahui kondisi tubuhmu dan memilih makanan yang tepat."
+            android:textSize="15sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="12dp"
+            android:lineSpacingExtra="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:text="🍎     🥑     🥦\n\nHealthy Body, Healthy Life"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_dark"
+            android:gravity="center"
+            android:background="@color/green_light"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Menu Utama"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnBMI"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="⚖ Hitung BMI"
+            android:textSize="17sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_primary"/>
+
+        <Button
+            android:id="@+id/btnMenu"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="🥗 Ide Menu Sehat"
+            android:textSize="17sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_primary"
+            android:layout_marginTop="15dp"/>
+
+        <Button
+            android:id="@+id/btnRiwayat"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="📊 Riwayat BMI"
+            android:textSize="17sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#269B70"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnAI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI Assistant"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#176B49"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnTentang"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ℹ Tentang Aplikasi"
+            android:textSize="17sp"
+            android:textColor="@color/green_dark"
+            android:backgroundTint="@color/green_light"
+            android:layout_marginTop="15dp"/>
+
+
+    </LinearLayout>
+</ScrollView>

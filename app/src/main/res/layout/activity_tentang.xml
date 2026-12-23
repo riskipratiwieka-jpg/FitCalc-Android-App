@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F9F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- JUDUL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tentang FitCalc"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#19734F"
+            android:gravity="center"
+            android:layout_marginTop="15dp"/>
+
+        <!-- LOGO -->
+        <ImageView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:src="@mipmap/ic_launcher"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:contentDescription="Logo FitCalc"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FITCALC"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#19734F"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Healthy Life Starts With You"
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:gravity="center"
+            android:layout_marginTop="5dp"/>
+
+        <!-- DESKRIPSI APLIKASI -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tentang Aplikasi"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#19734F"/>
+
+            <TextView
+                android:id="@+id/tvTentang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="FitCalc merupakan aplikasi kesehatan sederhana yang membantu pengguna menghitung Body Mass Index (BMI), mengetahui kategori berat badan, serta mendapatkan ide menu makanan sehat."
+                android:textSize="14sp"
+                android:textColor="#444444"
+                android:lineSpacingExtra="6dp"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+        <!-- FITUR APLIKASI -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fitur Aplikasi"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#19734F"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Kalkulator BMI\n\n2. Informasi kategori BMI\n\n3. Rekomendasi menu sehat\n\n4. Detail resep makanan\n\n5. Riwayat hasil perhitungan BMI"
+                android:textSize="14sp"
+                android:textColor="#444444"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- TEKNOLOGI -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Teknologi yang Digunakan"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#19734F"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Android Studio\n• Bahasa Pemrograman Java\n• XML Layout\n• SharedPreferences\n• Android SDK"
+                android:textSize="14sp"
+                android:textColor="#444444"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- IDENTITAS PEMBUAT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Identitas Pembuat"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#19734F"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nama: Eka Riskipratiwi\nNIM: STI202404081\nProgram Studi: Teknik Informatika"
+                android:textSize="14sp"
+                android:textColor="#444444"
+                android:lineSpacingExtra="7dp"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- CATATAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="FitCalc dibuat sebagai proyek pembelajaran pengembangan aplikasi Android. Informasi BMI yang ditampilkan merupakan skrining sederhana dan bukan diagnosis medis."
+            android:textSize="12sp"
+            android:textColor="#888888"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- TOMBOL KEMBALI -->
+        <Button
+            android:id="@+id/btnKembali"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Kembali"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#269B70"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

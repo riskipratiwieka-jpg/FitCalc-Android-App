@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F9F6"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- JUDUL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detail Resep Sehat"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#19734F"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pelajari bahan dan cara membuat menu sehat."
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- RESEP SARAPAN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:background="@drawable/bg_card">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/breakfast"
+                android:scaleType="centerCrop"
+                android:contentDescription="Oatmeal pisang telur dan susu"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. SARAPAN SEHAT"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Oatmeal, Pisang, Telur Rebus dan Susu"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Waktu memasak: ±15 menit"
+                android:textSize="13sp"
+                android:textColor="#269B70"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BAHAN-BAHAN:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• 5 sendok makan oatmeal\n• 1 buah pisang\n• 1 butir telur\n• 1 gelas susu rendah lemak\n• Air secukupnya"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CARA MEMBUAT:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Rebus oatmeal dengan air secukupnya hingga lembut.\n2. Kupas pisang lalu potong kecil-kecil.\n3. Rebus telur hingga matang.\n4. Sajikan oatmeal bersama pisang dan telur.\n5. Nikmati bersama segelas susu."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- RESEP MAKAN SIANG -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="18dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/lunch"
+                android:scaleType="centerCrop"
+                android:contentDescription="Nasi ayam panggang dan sayuran"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. MAKAN SIANG"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nasi, Ayam Panggang dan Sayuran"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Waktu memasak: ±30 menit"
+                android:textSize="13sp"
+                android:textColor="#269B70"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BAHAN-BAHAN:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• 1 porsi nasi putih\n• 1 potong dada ayam tanpa kulit\n• Brokoli secukupnya\n• 1 buah wortel\n• 1 buah tomat\n• 2 siung bawang putih\n• Garam dan lada secukupnya\n• Sedikit minyak zaitun"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CARA MEMBUAT:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Bersihkan ayam dan lumuri dengan bawang putih, garam, serta lada.\n2. Diamkan selama 10 menit.\n3. Panggang ayam hingga matang sempurna.\n4. Rebus brokoli dan wortel hingga matang tetapi tidak terlalu lembek.\n5. Potong tomat sebagai pelengkap.\n6. Sajikan ayam bersama nasi dan sayuran."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- RESEP MAKAN MALAM -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:background="@drawable/bg_card"
+            android:layout_marginTop="18dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:src="@drawable/dinner"
+                android:scaleType="centerCrop"
+                android:contentDescription="Sup sayuran tahu dan buah segar"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. MAKAN MALAM"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sup Sayuran, Tahu dan Buah Segar"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginTop="6dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Waktu memasak: ±20 menit"
+                android:textSize="13sp"
+                android:textColor="#269B70"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BAHAN-BAHAN:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• 2 potong tahu putih\n• 1 buah wortel\n• Brokoli secukupnya\n• Kubis secukupnya\n• 2 siung bawang putih\n• 500 ml air\n• Garam dan lada secukupnya\n• Buah semangka, pepaya atau anggur"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CARA MEMBUAT:"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="#19734F"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Potong tahu dan semua sayuran sesuai selera.\n2. Didihkan air bersama bawang putih.\n3. Masukkan wortel terlebih dahulu.\n4. Tambahkan brokoli, kubis dan tahu.\n5. Beri garam serta lada secukupnya.\n6. Masak hingga semua bahan matang.\n7. Sajikan sup bersama potongan buah segar."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- TOMBOL KEMBALI -->
+        <Button
+            android:id="@+id/btnKembali"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Kembali"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#269B70"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

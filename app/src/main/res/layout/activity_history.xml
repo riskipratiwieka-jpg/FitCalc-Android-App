@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F9F6"
+    android:padding="20dp">
+
+    <!-- Judul halaman -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Riwayat BMI"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:textColor="#19734F"/>
+
+    <!-- Keterangan -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar hasil perhitungan BMI sebelumnya."
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:layout_marginTop="7dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Daftar riwayat -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="Daftar riwayat hasil perhitungan BMI">
+        <LinearLayout
+            android:id="@+id/layoutRiwayat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <!-- Tombol hapus -->
+    <Button
+        android:id="@+id/btnHapus"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Hapus Semua Riwayat"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#D9534F"/>
+
+    <!-- Tombol kembali -->
+    <Button
+        android:id="@+id/btnKembali"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Kembali"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#269B70"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

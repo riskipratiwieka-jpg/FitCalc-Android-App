@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kalkulator BMI"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_primary"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Masukkan data tubuh untuk mengetahui indeks massa tubuhmu."
+            android:textSize="15sp"
+            android:textColor="@color/gray"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Berat Badan (kg)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginTop="30dp"/>
+
+        <EditText
+            android:id="@+id/etBerat"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contoh: 55"
+            android:inputType="numberDecimal"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:textColor="@color/black"
+            android:backgroundTint="@color/green_primary"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tinggi Badan (cm)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etTinggi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Contoh: 165"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+
+            android:backgroundTint="@color/green_primary"/>
+
+        <Button
+            android:id="@+id/btnHitung"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Hitung BMI"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            android:backgroundTint="@color/green_primary"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hasil BMI"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:id="@+id/tvHasil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="0.0"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_primary"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:id="@+id/tvKategori"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kategori: -"
+            android:textSize="17sp"
+            android:textColor="@color/black"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/btnMenuSehat"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Lihat Ide Menu Sehat"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/green_dark"
+            android:layout_marginTop="25dp"
+            android:enabled="true"/>
+
+    </LinearLayout>
+</ScrollView>
